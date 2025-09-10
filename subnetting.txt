@@ -1,0 +1,58 @@
+Subnetting 
+_________
+
+IP (Network)		Class 	Subnet Mask  
+192.168.25.0	C	255.255.255.0
+
+You have 256 ip addresses available
+
+/those availavble are the 2 to power 8 which give 256
+
+Network address = 192.168.25.0 (all ips start from .0)	First available ip address
+
+Broadcast Address (Last available ip address) = 192.168.25.255 (256 is not therebeacuse the maximum is 255)
+
+Host IPs = 256 -2 = 254 IPs
+
+
+Company has 4 departments
+1. Finance 
+2. HR Deoartment 
+3. Procurement 
+4. Tech
+
+Create 4 Networks (Subnetworks) from the single network available)
+
+Number of Networks = 2^n
+4 = 2^n -------> n = 2
+n - number of bits we can take from host portion
+
+128  64   32 16 8 4 2 1
+2^7  2^6  2^5
+128  64   32 16 8 4 2 1
+
+
+255.255.255.0 - 11111111.11111111.11111111.11000000 = 255.255.255.192
+Arrived at by picking 2 bits from the last binary in the subnet
+
+256 - 2 = before subnetting
+Find out fisrt Number of host in a subnet = 2^6 =64
+
+Subnet ranges for the 4 subnets:-
+1. 192.168.25.0 - 192.168.25.63 Network = 192.168.25.0 Broadcast = 192.168.25.63
+
+2. 192.168.25.64 - 192.168.25.127 Network = 192.168.25.64 Broadcast = 192.168.25.127
+
+3  192.168.25.128 - 192.168.25.191 Network = 192.168.25.128 Broadcast = 192.168.25.191
+
+4. 192.168.25.192 - 192.168.25.255 Network = 192.168.25.192 Broadcast
+= 192.168.25.255
+
+(keep adding 64 ips for each)
+
+
+Identify the subnet mask, cidr range, broadcastip, network ip, first and last usable address of the following ip
+
+156.54.1.24
+
+Create 6 subnets from the IP and give the same details as above for all subnet ranges 	
